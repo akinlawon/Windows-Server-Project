@@ -1,0 +1,7 @@
+*.docx
+*.pdf
+*.zip
+.DS_Store
+__MACOSX/
+*.log
+*.csv
